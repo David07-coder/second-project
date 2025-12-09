@@ -1,0 +1,116 @@
+
+
+body{
+    font-family:"Red Hat Display", san-serif;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    padding-top: 80px;
+    background-color: white;
+    background-image: url(pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    /* x */
+}
+
+.container-parent{
+    border-radius: 20px;
+    /* box-shadow: 1px 1px 1px black; */
+    height: 650px;
+    width: 420px;
+    border: black;
+    background-color: whitesmoke;
+
+}
+img{
+    width: 420px;
+    height: 200px;
+    border-radius: 12px 12px 0 0;
+}
+.content{
+    padding: 30px;
+    text-align: center;
+}
+
+.box{
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.icon-img{
+    width: 0px;
+    height: 0px;
+    display: flex;
+    align-items: center;
+    /* margin-bottom: 10px; */
+ /* gap: 8px; */
+}
+.change{
+    color: #4a3aff;
+    font-size: 14px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.payment-button{
+    width: 90%;
+    border: none;
+    background: #4b33ff;
+    color:white;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+      box-shadow: 0 10px 15px black;
+      display: flex;
+      justify-content: center;
+      /* align-content: center; */
+      /* padding-left:  5px; */
+}
+.payment-button:hover{
+    opacity: 0.9;
+}
+.cancel{
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+   justify-content: center;
+   width: 90%;
+   border: none;
+   font-weight: bold;
+}
+.cancel:hover{
+    text-decoration: underline;
+}
+#test{
+    width: 45px;
+    height: 45px;
+}
+.button-group{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.plan{
+    display: flex;
+    flex-direction: column;
+}
+
+.plan-duration {
+    margin: 0px;
+    font-weight: bold;
+}
+
+.price {
+    color: gray;
+}
